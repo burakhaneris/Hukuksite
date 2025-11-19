@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilişim Dolandırıcılığı | Avukat [Adınız]</title>
+    <style>
+        :root { --bg-color: #ffffff; --text-color: #1a1a1a; --accent-color: #000000; --light-gray: #f4f4f4; }
+        body.dark-mode { --bg-color: #121212; --text-color: #e0e0e0; --accent-color: #bb86fc; --light-gray: #1e1e1e; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: var(--bg-color); color: var(--text-color); line-height: 1.8; padding: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        h1 { color: var(--accent-color); border-bottom: 2px solid var(--accent-color); padding-bottom: 10px; margin-bottom: 20px; }
+        .back-btn { display: inline-block; margin-bottom: 20px; color: var(--accent-color); font-weight: bold; text-decoration: none; }
+        .content { font-size: 1.1rem; text-align: justify; }
+        strong { color: var(--accent-color); }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="index.html" class="back-btn">← Ana Sayfaya Dön</a>
+
+        <h1>Bilişim Sistemleriyle Dolandırıcılık (TCK 158/1-f)</h1>
+        
+        <div class="content">
+            <p><strong>Giriş:</strong> Teknolojinin gelişimiyle birlikte suç tipleri de şekil değiştirmiş, klasik dolandırıcılık yöntemleri yerini dijital ortamda işlenen suçlara bırakmıştır.</p>
+            <br>
+            <p>Türk Ceza Kanunu’nun 158. maddesinde düzenlenen <strong>"Nitelikli Dolandırıcılık"</strong>, özellikle bilişim sistemlerinin araç olarak kullanılması suretiyle işlendiğinde ağır cezai yaptırımları beraberinde getirmektedir.</p>
+            <br>
+            <h3>Suçun Unsurları</h3>
+            <p>Dolandırıcılık suçu, en genel tanımıyla; hileli davranışlarla bir kimseyi aldatıp, onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlamaktır. Banka veya kredi kurumlarının araç olarak kullanılması TCK m. 158/1-f bendi uyarınca suçun "nitelikli hali" olarak kabul edilir.</p>
+            <br>
+            <h3>Cezai Yaptırım</h3>
+            <p>Bu suçun cezası, üç yıldan on yıla kadar hapis ve beş bin güne kadar adli para cezasıdır.</p>
+            <br>
+            <p><em>Not: Bu makale bilgilendirme amaçlıdır.</em></p>
+        </div>
+    </div>
+
+</body>
+</html>
